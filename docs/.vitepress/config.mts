@@ -18,6 +18,7 @@ export default defineConfig({
   themeConfig: {
     logo: '/images/lin-glyph.svg',
     nav: [
+      { text: '首页', link: '/' },
       { text: '淋文化', link: '/culture/overview' },
       { text: '淋语', link: '/language/origin' },
       { text: '淋系人物', link: '/artists/standards' },
