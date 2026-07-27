@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">淋语来源与传播结构</title><desc id="d">歌曲舞台、人物素材和社群评论进入谐音改写，再传播至淋剧、视频和日常表达。</desc>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#6f3cc3"/><stop offset="1" stop-color="#c14f8a"/></linearGradient><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L10 3 0 6z" fill="#8b72b9"/></marker></defs>
+  <rect width="1200" height="560" rx="32" fill="#f7f4fb"/>
+  <g font-family="system-ui,'Microsoft YaHei',sans-serif" text-anchor="middle">
+    <text x="600" y="58" font-size="30" font-weight="700" fill="#39245b">淋语不是词表，而是一条持续循环的加工链</text>
+    <g fill="#fff" stroke="#d8cbea" stroke-width="2">
+      <rect x="55" y="120" width="240" height="100" rx="20"/><rect x="55" y="340" width="240" height="100" rx="20"/>
+      <rect x="470" y="220" width="260" height="120" rx="26" fill="url(#g)" stroke="none"/>
+      <rect x="905" y="90" width="240" height="90" rx="20"/><rect x="905" y="235" width="240" height="90" rx="20"/><rect x="905" y="380" width="240" height="90" rx="20"/>
+    </g>
+    <g font-size="24" font-weight="700" fill="#513478"><text x="175" y="164">歌曲、舞台、采访</text><text x="175" y="384">人物视频、旧帖</text><text x="1025" y="143">淋剧与剪辑</text><text x="1025" y="288">评论区接龙</text><text x="1025" y="433">日常网络表达</text></g>
+    <g font-size="16" fill="#77668d"><text x="175" y="194">可核验的原型文本</text><text x="175" y="414">语录、形象与争议</text></g>
+    <text x="600" y="270" font-size="28" font-weight="800" fill="#fff">谐音 · 套句 · 变体字</text><text x="600" y="306" font-size="18" fill="#f4eaff">社群反复改写并赋予新语境</text>
+  </g>
+  <g fill="none" stroke="#8b72b9" stroke-width="4" marker-end="url(#a)"><path d="M295 170C385 170 395 245 468 260"/><path d="M295 390C385 390 395 315 468 300"/><path d="M732 255C810 220 825 145 902 138"/><path d="M732 280H902"/><path d="M732 305C810 340 825 415 902 425"/><path d="M1025 472C875 540 315 535 175 443" stroke-dasharray="9 10"/></g>
+</svg>

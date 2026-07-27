@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+  <title id="t">淋文化当前状态</title><desc id="d">文化同时呈现档案化、碎片化和日常化。</desc>
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#fbf8ff"/><stop offset="1" stop-color="#fff8f2"/></linearGradient></defs>
+  <rect width="1200" height="520" rx="32" fill="url(#bg)"/>
+  <g font-family="system-ui,'Microsoft YaHei',sans-serif" text-anchor="middle">
+    <text x="600" y="68" font-size="31" font-weight="800" fill="#382457">同一文化，三种并行状态</text>
+    <g>
+      <circle cx="300" cy="275" r="155" fill="#6f3cc3" fill-opacity=".12" stroke="#6f3cc3" stroke-width="3"/>
+      <circle cx="600" cy="275" r="155" fill="#b03891" fill-opacity=".12" stroke="#b03891" stroke-width="3"/>
+      <circle cx="900" cy="275" r="155" fill="#df7a40" fill-opacity=".13" stroke="#df7a40" stroke-width="3"/>
+    </g>
+    <g font-size="28" font-weight="800"><text x="300" y="230" fill="#5b2fa7">档案化</text><text x="600" y="230" fill="#982975">碎片化</text><text x="900" y="230" fill="#b85a25">日常化</text></g>
+    <g font-size="18" fill="#5e5369"><text x="300" y="270">旧帖 · 人物谱系</text><text x="300" y="300">考据 · 补档 · 追忆</text><text x="600" y="270">跨平台短视频</text><text x="600" y="300">单梗传播 · 来源断裂</text><text x="900" y="270">语气词与套句扩散</text><text x="900" y="300">使用者未必知道出处</text></g>
+    <text x="600" y="478" font-size="18" fill="#746681">“过气”帖子本身仍在生产热度；尖锐传统与后期美化持续争论。</text>
+  </g>
+</svg>
