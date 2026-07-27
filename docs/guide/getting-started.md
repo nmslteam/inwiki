@@ -18,7 +18,7 @@ pnpm install
 pnpm docs:dev
 ```
 
-默认情况下，站点会在 `http://localhost:5173/inwiki/` 启动。
+默认情况下，站点会在 `http://localhost:5173/` 启动。
 
 ## 添加页面
 

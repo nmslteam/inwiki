@@ -4,7 +4,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'INWIKI',
   description: 'INWIKI 文档站点',
-  base: '/inwiki/',
+  base: '/',
   cleanUrls: true,
   lastUpdated: true,
 
