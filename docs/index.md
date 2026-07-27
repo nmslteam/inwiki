@@ -2,22 +2,43 @@
 layout: home
 
 hero:
-  name: INWIKI
-  text: 团队知识库
-  tagline: 使用 VitePress 构建、维护和发布文档
+  name: 淋文化 Wiki
+  text: 中文互联网亚文化资料库
+  tagline: 从恶搞、迷因到粉丝文化：以可核查来源保存语言、人物与传播史
+  image:
+    src: /images/lin-glyph.svg
+    alt: 淋文化 Wiki 标识
   actions:
     - theme: brand
-      text: 开始使用
-      link: /guide/getting-started
+      text: 阅读文化概述
+      link: /culture/overview
     - theme: alt
-      text: 查看源码
-      link: https://github.com/nmslteam/inwiki
+      text: 浏览人物档案
+      link: /artists/
 
 features:
-  - title: Markdown 驱动
-    details: 使用熟悉的 Markdown 编写内容，专注于知识本身。
-  - title: 快速可靠
-    details: 基于 Vite 和 Vue，提供快速的开发体验与静态站点输出。
-  - title: 自动发布
-    details: 推送到 main 分支后，由 GitHub Actions 自动部署到 Pages。
+  - icon: ◈
+    title: 淋文化
+    details: 梳理起源、媒介文本、社群认同，以及从攻击性恶搞向粉丝文化转化的过程。
+    link: /culture/overview
+  - icon: ◎
+    title: 淋系人物
+    details: 以活跃度、出道类型和证据等级三套标签，区分文化角色与未经证实的人物传闻。
+    link: /artists/
+  - icon: 语
+    title: 淋语
+    details: 从语气词、谐音、构词和社群语用出发，建立带语境说明的词汇索引。
+    link: /language/
+  - icon: ⌁
+    title: 研究档案
+    details: 汇总传播学论文、网页资料和评论区观察，并公开资料限制与编辑方法。
+    link: /research/thesis
 ---
+
+<div class="source-note">
+本站以文化史与传播研究为目的。历史材料可能包含贬损性称呼、性暗示和攻击性语言；正文将尽量使用中性表述，仅在解释原词时保留必要形式。涉及现实人物的负面说法，不因其在社区中流传而被视为事实。
+</div>
+
+## 本次整理范围
+
+第一版以用户提供的论文、百科条目、知乎问答、贴吧主题帖和 nmsl.in 专题页为资料基础，建立“文化—人物—语言—研究—来源”五层结构。后续新增资料将按同一证据规范进行增量整理。

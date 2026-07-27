@@ -1,6 +1,7 @@
-# INWIKI
+# 淋文化 Wiki
 
-基于 [VitePress](https://vitepress.dev/) 构建的文档站点。
+基于 [VitePress](https://vitepress.dev/) 构建的淋文化研究型资料库，发布于
+[wiki.nmsl.in](https://wiki.nmsl.in/)。
 
 ## 本地开发
 
@@ -20,5 +21,5 @@ pnpm docs:preview
 ```
 
 推送到 `main` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages。
-首次部署前，请在仓库的 **Settings → Pages → Build and deployment → Source**
-中选择 **GitHub Actions**。
+
+编辑人物条目前，请先阅读 `docs/sources/editorial.md` 中的证据、隐私与图片规范。

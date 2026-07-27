@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" role="img" aria-labelledby="title desc">
+  <title id="title">淋文化的传播嬗变</title>
+  <desc id="desc">从对立性恶搞，经由多模态再创作与社群扩散，转向粉丝化使用和日常网络语态</desc>
+  <defs>
+    <linearGradient id="line" x1="90" y1="0" x2="1010" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c0394f"/><stop offset=".52" stop-color="#7b4ac7"/><stop offset="1" stop-color="#278670"/>
+    </linearGradient>
+    <style>
+      .t{font-family:system-ui,'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#26232c}
+      .h{font-size:25px;font-weight:700}.p{font-size:17px;fill:#625d69}.year{font-size:16px;font-weight:700;fill:white}
+    </style>
+  </defs>
+  <rect width="1100" height="380" rx="26" fill="#faf8fc"/>
+  <path d="M120 190H980" stroke="url(#line)" stroke-width="8" stroke-linecap="round"/>
+  <g transform="translate(130 190)">
+    <circle r="32" fill="#c0394f"/><text class="year" text-anchor="middle" y="6">早期</text>
+    <text class="t h" x="-72" y="-65">对立性恶搞</text><text class="t p" x="-74" y="-36">粉丝冲突、贬损性命名</text>
+    <text class="t p" x="-74" y="78">意义以攻击与排斥为主</text>
+  </g>
+  <g transform="translate(420 190)">
+    <circle r="32" fill="#9151c6"/><text class="year" text-anchor="middle" y="6">扩散</text>
+    <text class="t h" x="-92" y="-65">多模态生产</text><text class="t p" x="-103" y="-36">图像、视频、淋语、淋剧</text>
+    <text class="t p" x="-96" y="78">参与者与平台持续增加</text>
+  </g>
+  <g transform="translate(700 190)">
+    <circle r="32" fill="#6c62bd"/><text class="year" text-anchor="middle" y="6">转化</text>
+    <text class="t h" x="-91" y="-65">粉丝化重释</text><text class="t p" x="-108" y="-36">“黑中带爱”的再编码</text>
+    <text class="t p" x="-104" y="78">原型人物与粉丝开始接纳</text>
+  </g>
+  <g transform="translate(970 190)">
+    <circle r="32" fill="#278670"/><text class="year" text-anchor="middle" y="6">泛化</text>
+    <text class="t h" x="-86" y="-65">日常化使用</text><text class="t p" x="-105" y="-36">脱离原始对象进入社交语态</text>
+    <text class="t p" x="-103" y="78">仍保留圈层身份与语境门槛</text>
+  </g>
+</svg>
