@@ -22,4 +22,4 @@ pnpm docs:preview
 
 推送到 `main` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages。
 
-编辑人物条目前，请先阅读 `docs/sources/editorial.md` 中的证据、隐私与图片规范。
+编辑人物条目前，请先阅读 `docs/about/editorial.md` 中的证据、隐私与图片规范。

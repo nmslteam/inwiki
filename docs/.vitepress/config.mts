@@ -4,7 +4,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: '淋文化 Wiki',
   titleTemplate: ':title · INWIKI',
-  description: '淋文化、淋系人物与淋语的研究型资料库',
+  description: '淋文化、淋系人物与领域研究的资料库',
   base: '/',
   cleanUrls: true,
   lastUpdated: true,
@@ -21,11 +21,9 @@ export default defineConfig({
     logo: '/images/lin-glyph.svg',
     nav: [
       { text: '首页', link: '/' },
-      { text: '文化', link: '/culture/overview' },
-      { text: '人物', link: '/artists/' },
-      { text: '淋语', link: '/language/' },
-      { text: '研究', link: '/research/thesis' },
-      { text: '来源', link: '/sources/' },
+      { text: '淋文化', link: '/culture/overview' },
+      { text: '淋系人物', link: '/artists/' },
+      { text: '领域研究', link: '/research/thesis' },
     ],
 
     sidebar: {
@@ -34,6 +32,8 @@ export default defineConfig({
           text: '淋文化',
           items: [
             { text: '概述', link: '/culture/overview' },
+            { text: '语录', link: '/culture/quotes' },
+            { text: '热梗', link: '/culture/memes' },
             { text: '历史与嬗变', link: '/culture/history' },
           ],
         },
@@ -43,34 +43,28 @@ export default defineConfig({
           text: '淋系人物',
           items: [
             { text: '分类与收录标准', link: '/artists/' },
-            { text: '人物档案', link: '/artists/catalog' },
-          ],
-        },
-      ],
-      '/language/': [
-        {
-          text: '淋语',
-          items: [
-            { text: '语言结构', link: '/language/' },
-            { text: '常用词汇表', link: '/language/lexicon' },
+            {
+              text: '人物档案',
+              collapsed: false,
+              items: [
+                { text: '档案总览', link: '/artists/profiles/' },
+                { text: '蔡依林', link: '/artists/profiles/jolin-tsai' },
+                { text: '周阴婷', link: '/artists/profiles/zhou-yinting' },
+                { text: '罗玉凤', link: '/artists/profiles/luo-yufeng' },
+                { text: '郑辉', link: '/artists/profiles/zheng-hui' },
+                { text: '杨蕊伊（拉拉）', link: '/artists/profiles/yang-ruiyi' },
+                { text: '其他人物', link: '/artists/profiles/others' },
+              ],
+            },
           ],
         },
       ],
       '/research/': [
         {
-          text: '研究与观察',
+          text: '领域研究',
           items: [
             { text: '传播学研究', link: '/research/thesis' },
             { text: '评论区观察', link: '/research/community-comments' },
-          ],
-        },
-      ],
-      '/sources/': [
-        {
-          text: '资料管理',
-          items: [
-            { text: '来源目录', link: '/sources/' },
-            { text: '编辑与证据规范', link: '/sources/editorial' },
           ],
         },
       ],

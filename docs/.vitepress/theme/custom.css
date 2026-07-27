@@ -114,7 +114,63 @@
   font-size: 14px;
 }
 
+.citation {
+  margin-left: .08em;
+  font-size: .72em;
+  font-weight: 650;
+  line-height: 0;
+  vertical-align: super;
+}
+
+.citation a {
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.references {
+  padding-left: 1.45rem;
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.references li {
+  padding-left: .25rem;
+  scroll-margin-top: 96px;
+}
+
+.references li + li {
+  margin-top: .55rem;
+}
+
+.references a {
+  word-break: break-word;
+}
+
+.profile-directory {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 1.5rem 0;
+}
+
+.profile-directory > a {
+  display: block;
+  padding: 1rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+}
+
+.profile-directory > a:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
 @media (max-width: 720px) {
   .taxonomy-grid { grid-template-columns: 1fr; }
+  .profile-directory { grid-template-columns: 1fr; }
   .portrait { float: none; width: 100%; max-width: 260px; margin: 1rem auto; }
 }
