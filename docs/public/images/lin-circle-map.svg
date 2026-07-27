@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">淋乐圈内容生产地图</title><desc id="d">素材通过出道进入人物库，再生成语录、改曲、淋剧和热度榜单。</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L10 3 0 6z" fill="#8c73b7"/></marker><linearGradient id="g" x1="0" x2="1"><stop stop-color="#6f3cc3"/><stop offset="1" stop-color="#b03891"/></linearGradient></defs>
+  <rect width="1200" height="560" rx="32" fill="#f8f5fc"/>
+  <g font-family="system-ui,'Microsoft YaHei',sans-serif" text-anchor="middle">
+    <text x="600" y="58" font-size="31" font-weight="800" fill="#3a2658">淋乐圈：把注意力戏仿成娱乐工业</text>
+    <g fill="#fff" stroke="#ddd2ea" stroke-width="2"><rect x="50" y="205" width="220" height="120" rx="24"/><rect x="380" y="195" width="240" height="140" rx="28" fill="url(#g)" stroke="none"/><rect x="760" y="78" width="200" height="90" rx="20"/><rect x="960" y="205" width="200" height="90" rx="20"/><rect x="760" y="392" width="200" height="90" rx="20"/></g>
+    <g font-weight="800"><text x="160" y="255" font-size="26" fill="#553574">现实素材</text><text x="500" y="250" font-size="28" fill="#fff">人物“出道”</text><text x="860" y="130" font-size="24" fill="#553574">语录与梗</text><text x="1060" y="257" font-size="24" fill="#553574">改曲／专辑</text><text x="860" y="445" font-size="24" fill="#553574">淋剧</text></g>
+    <g font-size="16" fill="#6e6179"><text x="160" y="288">舞台 · 视频 · 争议</text><text x="500" y="287" fill="#f5eaff">获得称号与角色设定</text></g>
+    <g fill="none" stroke="#8c73b7" stroke-width="4" marker-end="url(#a)"><path d="M270 265H377"/><path d="M622 235C690 210 700 135 758 125"/><path d="M622 265H957"/><path d="M622 295C690 325 700 430 758 437"/></g>
+    <path d="M1060 300C1060 520 470 540 270 320" fill="none" stroke="#c08cac" stroke-width="3" stroke-dasharray="8 9" marker-end="url(#a)"/>
+    <text x="620" y="518" font-family="system-ui,'Microsoft YaHei',sans-serif" text-anchor="middle" font-size="17" fill="#7a6688">作品重新制造热度，再决定谁“当红”、谁“过气”</text>
+  </g>
+</svg>

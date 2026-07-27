@@ -3,42 +3,49 @@ layout: home
 
 hero:
   name: 淋文化 Wiki
-  text: 中文互联网亚文化资料库
-  tagline: 从恶搞、迷因到粉丝文化：以可核查来源保存语言、人物与传播史
+  text: 中文互联网亚文化档案
+  tagline: 保存原话、梳理出处、区分现实与戏仿
   image:
     src: /images/lin-glyph.svg
     alt: 淋文化 Wiki 标识
   actions:
     - theme: brand
-      text: 阅读文化概述
+      text: 从淋文化开始
       link: /culture/overview
     - theme: alt
-      text: 浏览人物档案
-      link: /artists/
+      text: 浏览淋系人物
+      link: /artists/performers/
 
 features:
   - icon: ◈
     title: 淋文化
-    details: 梳理起源、媒介文本、社群认同，以及从攻击性恶搞向粉丝文化转化的过程。
+    details: 概述、淋梗、历史与现状；正面记录它从攻击性恶搞到粉丝式创作的变化。
     link: /culture/overview
+  - icon: 语
+    title: 淋语
+    details: 独立整理来源、词汇、语法和语录，区分公开原句与社群后配台词。
+    link: /language/origin
   - icon: ◎
     title: 淋系人物
-    details: 以活跃度、出道类型和证据等级三套标签，区分文化角色与未经证实的人物传闻。
-    link: /artists/
-  - icon: 语
-    title: 语录与热梗
-    details: 分别整理具有出处的固定语录，以及在社群传播中形成的热梗与表达模式。
-    link: /culture/quotes
-  - icon: ⌁
-    title: 领域研究
-    details: 汇总传播学论文、网页资料和评论区观察，并公开资料限制与编辑方法。
-    link: /research/thesis
+    details: 按恶性出道、奇葩出道、来源不足及当红／过气建立人物档案。
+    link: /artists/standards
+  - icon: ▤
+    title: 淋系资料
+    details: 阅读相关论文、新闻与评论区争论；每篇正文均用角标链接原始资料。
+    link: /archive/papers
 ---
 
-<div class="source-note">
-本站以文化史与传播研究为目的。历史材料可能包含贬损性称呼、性暗示和攻击性语言；正文将尽量使用中性表述，仅在解释原词时保留必要形式。涉及现实人物的负面说法，不因其在社区中流传而被视为事实。
+<div class="home-manifesto">
+  <span>INWIKI · 持续增量整理</span>
+  <strong>不把恶毒历史洗成无害段子，也不把社群传闻冒充现实事实。</strong>
+  <p>本站以用户提供的论文、百科、知乎、贴吧与专题页面为基础。尖锐原话在有出处的史料框中保留；人物事实、社区评价和淋剧设定分别书写。</p>
 </div>
 
-## 本次整理范围
+## 快速进入
 
-第一版以用户提供的论文、百科条目、知乎问答、贴吧主题帖和 nmsl.in 专题页为资料基础，建立“淋文化—淋系人物—领域研究”三层结构。每篇正文均采用角标引用与页底参考资料，后续新增资料也按同一规范增量整理。编辑原则见[本站编辑规范](/about/editorial)。
+<div class="quick-links">
+  <a href="/culture/memes"><span>01</span><strong>淋梗</strong><small>130、flop、本质骑士与作品体裁</small></a>
+  <a href="/language/vocabulary"><span>02</span><strong>淋语词汇</strong><small>惹、噜、厚、靴靴、珍素及用法</small></a>
+  <a href="/artists/performers/"><span>03</span><strong>人物总览</strong><small>核心、老牌、过气与待考人物</small></a>
+  <a href="/archive/comments"><span>04</span><strong>评论区</strong><small>保存争论、纠错与不客气的原始判断</small></a>
+</div>

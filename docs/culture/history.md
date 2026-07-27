@@ -1,4 +1,4 @@
-# 历史与嬗变
+# 历史
 
 <figure class="figure">
   <img src="/images/evolution.svg" alt="淋文化从对立性恶搞走向日常化使用的传播时间线">
