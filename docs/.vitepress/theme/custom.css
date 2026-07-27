@@ -1,0 +1,120 @@
+:root {
+  --vp-c-brand-1: #6f3cc3;
+  --vp-c-brand-2: #8554d7;
+  --vp-c-brand-3: #9a70e1;
+  --vp-c-brand-soft: rgba(111, 60, 195, 0.14);
+  --vp-c-tip-1: #6f3cc3;
+  --vp-c-tip-2: rgba(111, 60, 195, 0.12);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #5b2fa7 5%, #b03891 55%, #df7a40);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(160, 91, 214, .35), transparent 68%);
+  --vp-home-hero-image-filter: blur(54px);
+}
+
+.dark {
+  --vp-c-brand-1: #b895f1;
+  --vp-c-brand-2: #a87fe9;
+  --vp-c-brand-3: #9465db;
+  --vp-c-brand-soft: rgba(184, 149, 241, 0.16);
+}
+
+.VPDoc h1 {
+  letter-spacing: -.025em;
+}
+
+.VPDoc h2 {
+  border-top: 0;
+  margin-top: 2.4rem;
+}
+
+.VPDoc table {
+  display: table;
+  width: 100%;
+  font-size: 14px;
+}
+
+.VPDoc img {
+  border-radius: 14px;
+}
+
+.figure {
+  margin: 1.75rem 0;
+}
+
+.figure img {
+  width: 100%;
+  max-height: 540px;
+  object-fit: contain;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+}
+
+.figure figcaption {
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  line-height: 1.65;
+  margin-top: .65rem;
+  text-align: center;
+}
+
+.portrait {
+  float: right;
+  width: min(38%, 260px);
+  margin: 0 0 1.25rem 1.75rem;
+}
+
+.portrait img {
+  aspect-ratio: 5 / 7;
+  object-fit: cover;
+}
+
+.evidence {
+  display: inline-flex;
+  align-items: center;
+  min-width: 1.55rem;
+  justify-content: center;
+  padding: .08rem .42rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  vertical-align: .08em;
+}
+
+.evidence-a { color: #18794e; }
+.evidence-b { color: #2f6f9f; }
+.evidence-c { color: #9a6700; }
+.evidence-d { color: #b42318; }
+
+.taxonomy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 1.5rem 0;
+}
+
+.taxonomy-card {
+  padding: 1rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+}
+
+.taxonomy-card strong {
+  display: block;
+  margin-bottom: .35rem;
+}
+
+.source-note {
+  padding: .9rem 1rem;
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  border-radius: 0 10px 10px 0;
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+}
+
+@media (max-width: 720px) {
+  .taxonomy-grid { grid-template-columns: 1fr; }
+  .portrait { float: none; width: 100%; max-width: 260px; margin: 1rem auto; }
+}

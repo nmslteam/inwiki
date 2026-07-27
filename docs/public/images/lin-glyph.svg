@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">淋文化 Wiki 标识</title>
+  <desc id="desc">由语言气泡、传播波纹和“淋”字组成的紫色标识</desc>
+  <defs>
+    <linearGradient id="g" x1="30" y1="20" x2="286" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5630a6"/>
+      <stop offset=".58" stop-color="#a53f9b"/>
+      <stop offset="1" stop-color="#e07b40"/>
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="160" r="142" fill="url(#g)"/>
+  <path d="M75 92c0-23 19-42 42-42h87c23 0 42 19 42 42v79c0 23-19 42-42 42h-36l-46 44 8-44h-13c-23 0-42-19-42-42V92Z" fill="#fff" opacity=".96"/>
+  <text x="160" y="171" text-anchor="middle" font-size="92" font-weight="700" font-family="system-ui,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" fill="#6633ad">淋</text>
+  <path d="M83 246c28 24 57 35 86 33M67 272c33 27 71 40 111 38" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".72"/>
+</svg>
