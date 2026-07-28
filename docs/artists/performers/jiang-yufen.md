@@ -5,7 +5,7 @@
 **出道类型：** 奇葩出道派  
 **证据等级：** <span class="evidence evidence-c">C</span>
 
-蒋玉芬因一段与“买红糖”相关的视频进入人物谱系。与靠骂战或有害行为出道的人物不同，现有材料显示她主要靠表情、语气和生活化场景的反差走红，适合归为奇葩出道派。<sup class="citation"><a href="#ref-1">[1]</a></sup>
+蒋玉芬因一段与“买红糖”相关的视频进入人物谱系。她的走红完全依靠表情、语气和生活化场景之间的反差，与靠骂战或有害行为出道的人物有本质区别，属于典型的奇葩出道派。<sup class="citation"><a href="#ref-1">[1]</a></sup>
 
 <figure class="figure">
   <img src="/images/people/jiang-yufen-red-sugar.jpg" alt="蒋玉芬买红糖视频截图">
