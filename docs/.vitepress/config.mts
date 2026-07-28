@@ -2,16 +2,18 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '淋文化 Wiki',
-  titleTemplate: ':title · INWIKI',
-  description: '淋文化、淋语、淋系人物与相关资料的中文互联网亚文化资料库',
+  title: '淋基百科',
+  titleTemplate: ':title · 淋基百科',
+  description: '淋基百科是中文互联网淋文化档案馆，整理淋文化、淋语、淋系人物及相关资料。',
   base: '/',
   cleanUrls: true,
   lastUpdated: true,
   sitemap: { hostname: 'https://wiki.nmsl.in' },
 
   head: [
-    ['meta', { name: 'theme-color', content: '#6f3cc3' }],
+    ['meta', { name: 'theme-color', content: '#0052d9' }],
+    ['meta', { property: 'og:site_name', content: '淋基百科' }],
+    ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { name: 'referrer', content: 'strict-origin-when-cross-origin' }],
   ],
 

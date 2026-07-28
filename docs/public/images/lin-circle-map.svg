@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
   <title id="t">淋乐圈内容生产地图</title><desc id="d">素材通过出道进入人物库，再生成语录、改曲、淋剧和热度榜单。</desc>
-  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L10 3 0 6z" fill="#8c73b7"/></marker><linearGradient id="g" x1="0" x2="1"><stop stop-color="#6f3cc3"/><stop offset="1" stop-color="#b03891"/></linearGradient></defs>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0L10 3 0 6z" fill="#4d91ff"/></marker><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0052d9"/><stop offset="1" stop-color="#27c5ff"/></linearGradient></defs>
   <rect width="1200" height="560" rx="32" fill="#f8f5fc"/>
   <g font-family="system-ui,'Microsoft YaHei',sans-serif" text-anchor="middle">
     <text x="600" y="58" font-size="31" font-weight="800" fill="#3a2658">淋乐圈：把注意力戏仿成娱乐工业</text>
