@@ -187,10 +187,8 @@ const people = [
       </div>
 
       <div class="home-people__panel">
-        <div class="home-people__icon">
-          <UsergroupIcon aria-hidden="true" />
-        </div>
-        <h2>一人一档，逐个细品</h2>
+        <h2>一人一档，<br>逐个细品</h2>
+        <p>厚，逐个细品每位淋系人物的前世今生，重温他们当年如何发作出道、又怎样一路当红或 flop 到今日惹。</p>
         <a class="home-people__action" href="/artists/standards">
           查看淋系人物
           <ArrowRightIcon aria-hidden="true" />
