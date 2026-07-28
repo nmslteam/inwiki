@@ -6,7 +6,7 @@
 
 <div class="profile-directory">
   <a href="./jolin-tsai"><strong>蔡依林</strong><br><small>核心文本原型 · 当红</small></a>
-  <a href="./zhou-yinting"><strong>周阴婷</strong><br><small>恶性出道 · 高能见度</small></a>
+  <a href="./zhou-yinting"><strong>周阴婷（周英庭）</strong><br><small>恶性出道 · 高能见度</small></a>
   <a href="./luo-yufeng"><strong>罗玉凤</strong><br><small>长期角色 · 出道来源有争议</small></a>
   <a href="./zheng-hui"><strong>郑辉（佛公主）</strong><br><small>恶性出道 · 档案型</small></a>
   <a href="./yang-ruiyi"><strong>杨蕊伊（拉拉）</strong><br><small>奇葩出道 · “好女孩”</small></a>
@@ -20,7 +20,7 @@
 | 人物 | 主要称呼 | 出道性质 | 圈内热度 |
 |---|---|---|---|
 | 蔡依林 | 淋淋、天后 | 核心原型，不适用 | 长期核心 |
-| 周阴婷 | 阴婷等 | 恶性出道 | 当红 / 高能见度 |
+| 周阴婷（周英庭） | 南宁仙子等 | 恶性出道 | 当红 / 高能见度 |
 | 罗玉凤 | 凤凤 | 来源版本冲突 | 长期高能见度 |
 | 郑辉 | 佛公主 | 恶性出道 | 过气 / 档案型 |
 | 杨蕊伊 | 拉拉 | 奇葩出道 | 过气但反复被怀念 |
