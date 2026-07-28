@@ -85,7 +85,7 @@ const people = [
       <div class="home-hero__copy">
         <div class="home-eyebrow">
           <span class="home-eyebrow__pulse" />
-          LINJI WIKI · 持续补档
+          WIKI · 持续补档
         </div>
         <h1>
           淋基百科
@@ -132,10 +132,8 @@ const people = [
     <section class="home-section home-section--directory">
       <header class="home-section__header">
         <div>
-          <span class="home-section__kicker">档案路径 · 随便从哪里掉进去</span>
           <h2>四扇淋门，推开哪扇都够本质</h2>
         </div>
-        <p>想细品淋文化、精修淋语、围观淋系人物，还是考古论文评论，任选一门发作即可。</p>
       </header>
 
       <div class="home-directory">
@@ -157,7 +155,6 @@ const people = [
     <section class="home-section home-section--books">
       <header class="home-section__header">
         <div>
-          <span class="home-section__kicker">TEXTBOOK CABINET</span>
           <h2>普通淋语课程标准实验教科书</h2>
         </div>
         <a class="home-section__action" href="/language/origin">
@@ -183,34 +180,22 @@ const people = [
 
     <section class="home-people">
       <div class="home-people__glow" aria-hidden="true" />
-      <header class="home-people__header">
-        <div class="home-people__heading">
-          <div class="home-people__icon">
-            <UsergroupIcon aria-hidden="true" />
-          </div>
-          <div>
-            <span>LINJI PEOPLE DIRECTORY</span>
-            <h2>一人一档，逐个细品</h2>
-          </div>
-        </div>
-        <p>从当红到过气，从恶性出道到奇葩出道：名字、旧照、名场面和出道原因，各自归档。</p>
-      </header>
-
-      <a class="home-people__gallery" href="/artists/standards" aria-label="进入淋系人物 Wiki">
-        <figure v-for="(person, index) in people" :key="person.image" class="home-person">
+      <div class="home-people__wall" aria-label="淋系人物照片墙">
+        <figure v-for="person in people" :key="person.image" class="home-person">
           <img :src="person.image" :alt="person.alt" width="720" height="720">
-          <figcaption>
-            <span>人物档案</span>
-            <strong>{{ String(index + 1).padStart(2, '0') }}</strong>
-          </figcaption>
         </figure>
-      </a>
+      </div>
 
-      <a class="home-people__action" href="/artists/standards">
-        <UsergroupIcon aria-hidden="true" />
-        进入淋系人物 Wiki
-        <ArrowRightIcon aria-hidden="true" />
-      </a>
+      <div class="home-people__panel">
+        <div class="home-people__icon">
+          <UsergroupIcon aria-hidden="true" />
+        </div>
+        <h2>一人一档，逐个细品</h2>
+        <a class="home-people__action" href="/artists/standards">
+          查看淋系人物
+          <ArrowRightIcon aria-hidden="true" />
+        </a>
+      </div>
     </section>
   </div>
 </template>
