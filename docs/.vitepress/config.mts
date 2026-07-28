@@ -30,9 +30,22 @@ export default defineConfig({
         text: '淋文化',
         items: [
           { text: '概述', link: '/culture/overview' },
-          { text: '淋梗', link: '/culture/memes' },
           { text: '历史', link: '/culture/history' },
           { text: '现状', link: '/culture/status' },
+          {
+            text: '衍生物',
+            collapsed: false,
+            items: [
+              { text: '音乐', link: '/culture/derivatives/music' },
+              { text: '视频', link: '/culture/derivatives/video' },
+              { text: '表情包', link: '/culture/derivatives/emotes' },
+              { text: '传统淋剧', link: '/culture/derivatives/lin-drama' },
+              { text: '游戏', link: '/culture/derivatives/games' },
+              { text: '小说', link: '/culture/derivatives/novels' },
+              { text: '概念及实体', link: '/culture/derivatives/concepts' },
+            ],
+          },
+          { text: '纠错', link: '/culture/corrections' },
         ],
       }],
       '/language/': [{
@@ -42,6 +55,7 @@ export default defineConfig({
           { text: '词汇', link: '/language/vocabulary' },
           { text: '语法', link: '/language/grammar' },
           { text: '语录', link: '/language/quotes' },
+          { text: '淋梗', link: '/language/memes' },
         ],
       }],
       '/artists/': [{
@@ -53,7 +67,6 @@ export default defineConfig({
             text: '淋系艺人',
             collapsed: false,
             items: [
-              { text: '人物总览', link: '/artists/performers/' },
               { text: '蔡依林', link: '/artists/performers/jolin-tsai' },
               { text: '周阴婷（周英庭）', link: '/artists/performers/zhou-yinting' },
               { text: '罗玉凤', link: '/artists/performers/luo-yufeng' },
@@ -61,7 +74,6 @@ export default defineConfig({
               { text: '杨蕊伊（拉拉）', link: '/artists/performers/yang-ruiyi' },
               { text: '庄则明（庄泽明）', link: '/artists/performers/zhuang-zeming' },
               { text: '蒋玉芬', link: '/artists/performers/jiang-yufen' },
-              { text: '旧人物档案', link: '/artists/performers/archive' },
             ],
           },
           { text: '其他淋系人物', link: '/artists/others' },

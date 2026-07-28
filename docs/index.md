@@ -14,16 +14,16 @@ hero:
       link: /culture/overview
     - theme: alt
       text: 浏览淋系人物
-      link: /artists/performers/
+      link: /artists/performers/jolin-tsai
 
 features:
   - icon: ◈
     title: 淋文化
-    details: 概述、淋梗、历史与现状；正面记录它从攻击性恶搞到粉丝式创作的变化。
+    details: 概述、历史、现状、衍生物与纠错；正面记录它从攻击性恶搞到粉丝式创作的变化。
     link: /culture/overview
   - icon: 语
     title: 淋语
-    details: 独立整理来源、词汇、语法和语录，区分公开原句与社群后配台词。
+    details: 独立整理来源、词汇、语法、语录和淋梗，区分公开原句与社群后配台词。
     link: /language/origin
   - icon: ◎
     title: 淋系人物
@@ -44,8 +44,8 @@ features:
 ## 快速进入
 
 <div class="quick-links">
-  <a href="/culture/memes"><span>01</span><strong>淋梗</strong><small>130、flop、本质骑士与作品体裁</small></a>
+  <a href="/language/memes"><span>01</span><strong>淋梗</strong><small>130、flop、本质骑士与作品体裁</small></a>
   <a href="/language/vocabulary"><span>02</span><strong>淋语词汇</strong><small>惹、噜、厚、靴靴、珍素及用法</small></a>
-  <a href="/artists/performers/"><span>03</span><strong>人物总览</strong><small>核心、老牌、过气与待考人物</small></a>
+  <a href="/culture/derivatives/music"><span>03</span><strong>衍生物</strong><small>音乐、视频、表情包、淋剧、游戏与小说</small></a>
   <a href="/archive/comments"><span>04</span><strong>评论区</strong><small>保存争论、纠错与不客气的原始判断</small></a>
 </div>
