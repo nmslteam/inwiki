@@ -18,7 +18,7 @@ export default defineConfig({
   ],
 
   themeConfig: {
-    logo: '/images/home/hat.webp',
+    logo: '/images/home/ying-avatar.webp',
     nav: [
       { text: '首页', link: '/' },
       { text: '淋文化', link: '/culture/overview' },

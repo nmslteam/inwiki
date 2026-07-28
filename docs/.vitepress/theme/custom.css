@@ -43,8 +43,8 @@ body {
 }
 
 .VPNavBarTitle .logo {
-  width: 44px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   object-fit: contain;
 }
 
@@ -631,11 +631,13 @@ body {
 }
 
 .home-section--directory {
+  padding-top: 77px;
   background: var(--vp-c-bg);
 }
 
 .home-section--books {
   position: relative;
+  padding-top: 77px;
   background:
     linear-gradient(135deg, rgba(0, 82, 217, .07), transparent 42%),
     var(--vp-c-bg-soft);
@@ -933,22 +935,6 @@ body {
   content: '';
 }
 
-.home-people__icon {
-  display: grid;
-  place-items: center;
-  width: 52px;
-  height: 52px;
-  border: 1px solid rgba(255, 255, 255, .25);
-  border-radius: 15px;
-  background: rgba(255, 255, 255, .1);
-  backdrop-filter: blur(10px);
-}
-
-.home-people__icon svg {
-  width: 25px;
-  height: 25px;
-}
-
 .home-people__panel {
   position: relative;
   z-index: 1;
@@ -972,6 +958,14 @@ body {
   font-weight: 850;
   letter-spacing: -.05em;
   line-height: 1.08;
+}
+
+.home-people__panel p {
+  max-width: 390px;
+  margin: 1.35rem 0 0;
+  color: rgba(255, 255, 255, .72);
+  font-size: 14px;
+  line-height: 1.85;
 }
 
 .home-person {
@@ -1116,11 +1110,11 @@ body {
     text-align: center;
   }
 
-  .home-people__icon {
-    margin: 0 auto;
+  .home-people__panel::before {
+    margin-inline: auto;
   }
 
-  .home-people__panel::before {
+  .home-people__panel p {
     margin-inline: auto;
   }
 }
@@ -1201,6 +1195,11 @@ body {
     padding: 68px 20px;
   }
 
+  .home-section--directory,
+  .home-section--books {
+    padding-top: 54px;
+  }
+
   .home-section__header {
     display: block;
     margin-bottom: 1.65rem;
@@ -1241,13 +1240,13 @@ body {
     border-radius: 22px;
   }
 
-  .home-people__icon {
-    width: 46px;
-    height: 46px;
-  }
-
   .home-people__panel h2 {
     font-size: 2.35rem;
+  }
+
+  .home-people__panel p {
+    font-size: 13px;
+    line-height: 1.8;
   }
 
   .home-person {
