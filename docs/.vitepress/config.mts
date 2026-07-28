@@ -55,7 +55,7 @@ export default defineConfig({
             items: [
               { text: '人物总览', link: '/artists/performers/' },
               { text: '蔡依林', link: '/artists/performers/jolin-tsai' },
-              { text: '周阴婷', link: '/artists/performers/zhou-yinting' },
+              { text: '周阴婷（周英庭）', link: '/artists/performers/zhou-yinting' },
               { text: '罗玉凤', link: '/artists/performers/luo-yufeng' },
               { text: '郑辉', link: '/artists/performers/zheng-hui' },
               { text: '杨蕊伊（拉拉）', link: '/artists/performers/yang-ruiyi' },
