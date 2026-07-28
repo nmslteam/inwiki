@@ -5,8 +5,6 @@ import {
   ChatBubbleHistoryIcon,
   FileSearchIcon,
   HistoryIcon,
-  MusicIcon,
-  SearchIcon,
   TranslateIcon,
   UsergroupIcon,
 } from 'tdesign-icons-vue-next'
@@ -62,6 +60,19 @@ const books = [
     tone: 'red',
   },
 ]
+
+const people = [
+  { image: '/images/home/people/portrait-01.webp', alt: '淋系人物资料图 01' },
+  { image: '/images/home/people/portrait-02.webp', alt: '淋系人物资料图 02' },
+  { image: '/images/home/people/si-gua-01.webp', alt: '丝瓜资料图 01' },
+  { image: '/images/home/people/zhuang-yanniang.webp', alt: '庄艳娘资料图' },
+  { image: '/images/home/people/si-gua-02.webp', alt: '丝瓜资料图 02' },
+  { image: '/images/home/people/qin-xinglong.webp', alt: '秦兴隆资料图' },
+  { image: '/images/home/people/portrait-07.webp', alt: '淋系人物资料图 07' },
+  { image: '/images/home/people/luo-yufeng.webp', alt: '罗玉凤资料图' },
+  { image: '/images/home/people/lin-smile.webp', alt: '淋笑资料图' },
+  { image: '/images/home/people/zhou-yinting.webp', alt: '周阴婷经典资料图' },
+]
 </script>
 
 <template>
@@ -81,7 +92,7 @@ const books = [
           <span>中文互联网淋文化档案馆</span>
         </h1>
         <p class="home-hero__lead">
-          一个偏科、记仇、持续补档的资料站。只收我们关心的旧梗、人物和作品；能对上的写清楚，对不上的把争议原样留着。
+          这里专做本质工作：把散落的淋言淋语、古早人物、名场面和衍生作品逐条捞回。想查谁的前世今生，或是哪句淋语从哪儿发作，直接翻档细品。
         </p>
         <div class="home-actions">
           <a class="home-button home-button--primary" href="/culture/overview">
@@ -89,9 +100,9 @@ const books = [
             开始翻档
             <ArrowRightIcon aria-hidden="true" />
           </a>
-          <a class="home-button home-button--secondary" href="/language/vocabulary">
-            <SearchIcon aria-hidden="true" />
-            查淋语词汇
+          <a class="home-button home-button--secondary" href="/language/origin">
+            <TranslateIcon aria-hidden="true" />
+            学习淋语
           </a>
         </div>
         <div class="home-signal">
@@ -121,10 +132,10 @@ const books = [
     <section class="home-section home-section--directory">
       <header class="home-section__header">
         <div>
-          <span class="home-section__kicker">ARCHIVE DIRECTORY</span>
-          <h2>四条路，随便从哪里掉进去</h2>
+          <span class="home-section__kicker">档案路径 · 随便从哪里掉进去</span>
+          <h2>四扇淋门，推开哪扇都够本质</h2>
         </div>
-        <p>这不是一份体面的文化史。它更像一只翻不完的旧硬盘：正文、截图、评论和后来的改编挤在一起。</p>
+        <p>想细品淋文化、精修淋语、围观淋系人物，还是考古论文评论，任选一门发作即可。</p>
       </header>
 
       <div class="home-directory">
@@ -149,7 +160,11 @@ const books = [
           <span class="home-section__kicker">TEXTBOOK CABINET</span>
           <h2>普通淋语课程标准实验教科书</h2>
         </div>
-        <p>三册封面作为淋语衍生图像归档。荒唐得足够完整时，它自己就有了一套教材。</p>
+        <a class="home-section__action" href="/language/origin">
+          <TranslateIcon aria-hidden="true" />
+          学习淋语
+          <ArrowRightIcon aria-hidden="true" />
+        </a>
       </header>
 
       <div class="home-books">
@@ -166,16 +181,34 @@ const books = [
       </div>
     </section>
 
-    <section class="home-dispatch">
-      <div class="home-dispatch__icon">
-        <MusicIcon aria-hidden="true" />
-      </div>
-      <div>
-        <span>从衍生物继续</span>
-        <h2>音乐、视频、表情包、淋剧、游戏、小说与实体</h2>
-      </div>
-      <a href="/culture/derivatives/music">
-        浏览全部衍生物
+    <section class="home-people">
+      <div class="home-people__glow" aria-hidden="true" />
+      <header class="home-people__header">
+        <div class="home-people__heading">
+          <div class="home-people__icon">
+            <UsergroupIcon aria-hidden="true" />
+          </div>
+          <div>
+            <span>LINJI PEOPLE DIRECTORY</span>
+            <h2>一人一档，逐个细品</h2>
+          </div>
+        </div>
+        <p>从当红到过气，从恶性出道到奇葩出道：名字、旧照、名场面和出道原因，各自归档。</p>
+      </header>
+
+      <a class="home-people__gallery" href="/artists/standards" aria-label="进入淋系人物 Wiki">
+        <figure v-for="(person, index) in people" :key="person.image" class="home-person">
+          <img :src="person.image" :alt="person.alt" width="720" height="720">
+          <figcaption>
+            <span>人物档案</span>
+            <strong>{{ String(index + 1).padStart(2, '0') }}</strong>
+          </figcaption>
+        </figure>
+      </a>
+
+      <a class="home-people__action" href="/artists/standards">
+        <UsergroupIcon aria-hidden="true" />
+        进入淋系人物 Wiki
         <ArrowRightIcon aria-hidden="true" />
       </a>
     </section>
