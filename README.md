@@ -1,4 +1,4 @@
-# 淋文化 Wiki
+# 淋基百科
 
 基于 [VitePress](https://vitepress.dev/) 构建的淋文化研究型资料库，发布于
 [wiki.nmsl.in](https://wiki.nmsl.in/)。

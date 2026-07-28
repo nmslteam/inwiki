@@ -5,8 +5,8 @@
   <g font-family="system-ui,'Microsoft YaHei',sans-serif" text-anchor="middle">
     <text x="600" y="68" font-size="31" font-weight="800" fill="#382457">同一文化，三种并行状态</text>
     <g>
-      <circle cx="300" cy="275" r="155" fill="#6f3cc3" fill-opacity=".12" stroke="#6f3cc3" stroke-width="3"/>
-      <circle cx="600" cy="275" r="155" fill="#b03891" fill-opacity=".12" stroke="#b03891" stroke-width="3"/>
+      <circle cx="300" cy="275" r="155" fill="#0052d9" fill-opacity=".12" stroke="#0052d9" stroke-width="3"/>
+      <circle cx="600" cy="275" r="155" fill="#27c5ff" fill-opacity=".12" stroke="#27c5ff" stroke-width="3"/>
       <circle cx="900" cy="275" r="155" fill="#df7a40" fill-opacity=".13" stroke="#df7a40" stroke-width="3"/>
     </g>
     <g font-size="28" font-weight="800"><text x="300" y="230" fill="#5b2fa7">档案化</text><text x="600" y="230" fill="#982975">碎片化</text><text x="900" y="230" fill="#b85a25">日常化</text></g>

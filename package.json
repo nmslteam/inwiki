@@ -1,5 +1,5 @@
 {
-  "name": "inwiki",
+  "name": "linji-wiki",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.9.0",
@@ -9,6 +9,7 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
+    "tdesign-icons-vue-next": "^0.4.7",
     "vitepress": "1.6.4"
   }
 }
