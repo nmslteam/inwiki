@@ -28,7 +28,7 @@
 
 <figure class="figure">
   <img src="/images/sources/linju-mid-autumn.jpg" alt="淋剧中秋特别篇页面截图">
-  <figcaption>淋剧把人物素材组织为连续叙事。截图来源：用户提供链接中的公开页面，仅用于文化史说明。</figcaption>
+  <figcaption>淋剧把人物素材组织为连续叙事。截图取自《难忘淋宵》公开页面。</figcaption>
 </figure>
 
 ## 参考资料
