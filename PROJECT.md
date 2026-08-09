@@ -1,5 +1,12 @@
 # 项目说明
 
+## 项目信息
+
+- 项目名称：淋基百科
+- 项目类型：静态 Wiki 网站
+- 项目定位：中文互联网淋文化档案馆
+- 当前阶段：正式上线后的持续维护期
+
 ## 项目定位
 
 淋基百科是中文互联网淋文化档案馆，以公开资料为基础整理淋文化、淋语、淋系人物、衍生创作及相关研究材料。
@@ -14,7 +21,7 @@
 
 ## 当前状态
 
-- 当前版本：`v1.0.0`
+- 当前版本：`v2.0.0`
 - 当前阶段：正式上线后的持续维护期
 - 正式域名：<https://wiki.nmsl.in/>
 - 主分支：`main`
@@ -30,17 +37,29 @@
 | 图标 | TDesign Icons Vue Next |
 | 包管理 | pnpm 11.9.0 |
 | Node.js | 24（CI 标准） |
-| 源码目录 | `源码/` |
-| 内容目录 | `源码/docs/` |
-| 主题目录 | `源码/docs/.vitepress/theme/` |
+| 编程语言 | TypeScript、Vue、CSS、Markdown |
+| 后端框架 | 无；纯静态站点 |
+| 数据库 | 无 |
+| 数据存储 | Git 管理的 Markdown 与静态资源 |
+| 程序目录 | `程序/` |
+| 内容目录 | `程序/docs/` |
+| 主题目录 | `程序/docs/.vitepress/theme/` |
 | 部署 | `.github/workflows/deploy.yml` |
+| CI/CD | GitHub Actions、GitHub Pages |
 
 ## 构建流程
 
-1. 在 `源码/` 安装锁定依赖。
-2. VitePress 从 `源码/docs/` 生成静态站点。
-3. 产物写入 `源码/docs/.vitepress/dist/`。
+1. 在 `程序/` 安装锁定依赖。
+2. VitePress 从 `程序/docs/` 生成静态站点。
+3. 产物写入 `程序/docs/.vitepress/dist/`。
 4. GitHub Pages 发布静态产物并绑定 `wiki.nmsl.in`。
+
+## 技术约束
+
+- 正式发布内容只能来自 `程序/`，不得将项目根目录或 `资源/` 打入安装包。
+- 保持纯静态 VitePress 架构，不引入数据库或服务端，除非经过明确架构决策。
+- `.github/` 因 GitHub 平台识别要求保留在根目录。
+- Wiki 正文继续采用角标引用与页底参考资料体系。
 
 ## 当前维护重点
 
