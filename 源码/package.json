@@ -1,15 +1,18 @@
 {
   "name": "linji-wiki",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.9.0",
   "scripts": {
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:preview": "vitepress preview docs",
+    "test:structure": "node ../测试/verify-structure.mjs"
   },
   "devDependencies": {
     "tdesign-icons-vue-next": "^0.4.7",
-    "vitepress": "1.6.4"
+    "vitepress": "1.6.4",
+    "vue": "3.5.40"
   }
 }
