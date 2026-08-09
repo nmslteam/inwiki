@@ -1,6 +1,9 @@
-node_modules/
-.pnpm-store/
-tmp/
-docs/.vitepress/cache/
-docs/.vitepress/dist/
+源码/node_modules/
+源码/.pnpm-store/
+环境/.pnpm-store/
+环境/浏览器配置/
+环境/旧依赖快照/
+文档/研究资料/历史采集工作区/
+源码/docs/.vitepress/cache/
+源码/docs/.vitepress/dist/
 *.local
