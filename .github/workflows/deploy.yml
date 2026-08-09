@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: 源码
+        working-directory: 程序
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -36,7 +36,7 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
-          cache-dependency-path: 源码/pnpm-lock.yaml
+          cache-dependency-path: 程序/pnpm-lock.yaml
 
       - name: Setup Pages
         uses: actions/configure-pages@v6
@@ -50,7 +50,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: 源码/docs/.vitepress/dist
+          path: 程序/docs/.vitepress/dist
 
   deploy:
     environment:
